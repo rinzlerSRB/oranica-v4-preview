@@ -1,0 +1,3 @@
+# Klijentski pregled: svaka stranica nosi noindex.
+User-agent: *
+Allow: /
